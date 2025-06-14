@@ -36,3 +36,11 @@ This contains the actual discord bot object. The discord Bot is a bindable singl
 
 The `Bot` object contains an `_InnerClient`, which is the `discord.py`'s bot class and contains all information you need from the discord API. When any functions from the `_InnerClient` are needed, a wrapper function should be created in the `Bot` class.
 
+# Commands
+
+Discord commands can be found [here](../blob/main/src/commands).
+
+Command groups (COGs) need to be registered in the [setup_hook](#bot_initpy). They require a unique name and a description, as well as at least one command. For detailed information about cogs, check out the discord.py documentation [here](https://discordpy.readthedocs.io/en/stable/ext/commands/cogs.html).
+
+A command in this bot should always do one thing only: create a discord context, deferring the interaction, and pass the parameters to a Service/Worker/Some other class that has the implementation for what the command is supposed to do. This way, the same implementation can be added to the REST-API, allowing the browser version of the bot to execute the same task.
+
