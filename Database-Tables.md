@@ -18,3 +18,4 @@ columns: (array of objects)
 * **Internal IDs**: `SERIAL` with `primary_key:true`
 * **Dictionaries / JSON-Structures**: `JSON`
 * **Enumerations**: `VARCHAR(30)`. Make enumerations readable. The performance gained through numeric Enumerations is so little that it's not worth it for the scope of this bot.
+* Avoid `TEXT` type. I still have yet to see a benefit for it, the type seems rather slow to work with.
