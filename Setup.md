@@ -38,6 +38,8 @@ cd krile-eureka
 
 ## Change local paths of `docker-compose-debug.yaml`.
 
+## Invite the bot into your servers.
+
 ## Run the application using F5 in VS Code.
 
 ### Troubleshooting
