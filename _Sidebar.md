@@ -1,4 +1,4 @@
-[Index](Index)
+[Home](Home)
 
 # # Coding guide
 
