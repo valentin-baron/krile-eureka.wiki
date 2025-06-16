@@ -1,21 +1,21 @@
 [🏠 Home](Home)
 
-## Basics
+## 🧰 Basics
 
 * [🚀 Setup & Installation](Setup)
-* [🚩 Discord configuration](Discord-Configuration)
+* [⚙️ Discord Configuration](Discord-Configuration)
 
-## Reference
+## 📚 Reference
 
-* [Tables overview](Tables)
-* [Commands](Commands)
+* [📊 Tables Overview](Tables)
+* [💬 Bot Commands](Commands)
 
-## Coding guide
+## 🧑‍💻 Coding Guide
 
-* [Framework Structure](Framework-Structure)
-* [Database Tables](Database-Tables)
-* [MVC Models](MVC-Models)
-* [Workflows](Workflows)
-* [Tasks](Tasks)
-* [API Endpoint](API-Endpoint)
-* [Execution Context](Execution-Context)
+* [🏗️ Framework Structure](Framework-Structure)
+* [🗄️ Database Tables](Database-Tables)
+* [🧩 MVC Models](MVC-Models)
+* [🔁 Workflows](Workflows)
+* [⏱️ Background Tasks](Tasks)
+* [🌐 API Endpoint](API-Endpoint)
+* [🧠 Execution Context](Execution-Context)
