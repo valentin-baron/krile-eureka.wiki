@@ -25,6 +25,6 @@ Krile Eureka is part of a broader project suite:
 
 Want to deploy the bot? Start here:
 
-- [Setup & Installation](Setup-and-Installation) - TODO
-- [Configuration Guide](Configuration) - TODO
-- [Bot Commands Reference](Command-List) - TODO
+- [Setup & Installation](Setup)
+- [Configuration Guide](Configuration)
+- [Bot Commands Reference](Commands-)
