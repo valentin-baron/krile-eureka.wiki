@@ -42,6 +42,6 @@ cd krile-eureka
 
 ## Run the application using F5 in VS Code.
 
-### Troubleshooting
+# Troubleshooting
 
 When running pgadmin container, [this problem](https://stackoverflow.com/questions/64781245/permission-denied-var-lib-pgadmin-sessions-in-docker) may occur.
