@@ -14,7 +14,7 @@
 
 * [🏗️ Framework Structure](Framework-Structure)
 * [🗄️ Database Tables](Database-Tables)
-* [🧩 MVC Models (TODO)](MVC-Models)
+* [🧩 MVC Models](MVC-Models)
 * [🔁 Workflows (TODO)](Workflows)
 * [⏱️ Background Tasks (TODO)](Tasks)
 * [🌐 API Endpoint (TODO)](API-Endpoint)
