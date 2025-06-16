@@ -5,9 +5,10 @@
 * [🚀 Setup & Installation](Setup)
 * [🚩 Discord configuration](Discord-Configuration)
 
-## Database
+## Reference
 
 * [Tables overview](Tables)
+* [Commands](Commands)
 
 ## Coding guide
 
